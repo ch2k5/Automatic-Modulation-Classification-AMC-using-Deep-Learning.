@@ -1,0 +1,11 @@
+Metric,Value
+Training GPU,NVIDIA GeForce RTX 3070 Ti
+Dedicated GPU memory (GB),8
+Trainable parameters,1395291
+Maximum epochs,150
+Completed epochs,56
+Best epoch,49
+Recorded training time (seconds),354.03
+Recorded training time (minutes),5.9
+Average epoch time (seconds),6.32
+Model weights size (MiB),5.33

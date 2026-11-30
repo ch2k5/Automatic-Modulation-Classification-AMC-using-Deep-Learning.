@@ -1,0 +1,38 @@
+{
+    "dataset": "RML2016.10a",
+    "normalization_methods": [
+        "none",
+        "l2",
+        "rms",
+        "zscore",
+        "minmax"
+    ],
+    "normalization_parameters": {
+        "rms": 0.006048284714944517,
+        "mean": -0.00027281533648926894,
+        "std": 0.006042128746128676,
+        "min": -0.15494553744792938,
+        "max": 0.1642291247844696
+    },
+    "normalization_estimated_from": "training_subset_only",
+    "selected_normalization": "rms",
+    "selection_criterion": "Validation accuracy, validation loss, and computational cost",
+    "epsilon": 1e-12,
+    "input_shape": [
+        2,
+        128
+    ],
+    "input_dtype": "float32",
+    "label_dtype": "int64",
+    "number_of_classes": 11,
+    "random_seed": 42,
+    "split_ratios": {
+        "training": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "label_mapping_file": "label_mapping.json",
+    "split_indices_file": "dataset_split_indices.npz",
+    "pytorch_version": "2.14.1+cu130",
+    "numpy_version": "2.5.5"
+}

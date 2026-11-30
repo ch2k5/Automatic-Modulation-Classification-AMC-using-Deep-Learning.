@@ -1,0 +1,9 @@
+Metric,Value
+Test Loss,1.2077928466796874
+Accuracy (%),54.375757575757575
+Macro Precision (%),67.30040102100449
+Macro Recall (%),54.375757575757575
+Macro F1-score (%),55.153377271101576
+Correct Predictions,17944.0
+Incorrect Predictions,15056.0
+Total Test Observations,33000.0
